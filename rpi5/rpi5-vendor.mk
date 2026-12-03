@@ -17,6 +17,8 @@ PRODUCT_COPY_FILES += \
     $(foreach f,$(wildcard $(HAILO_VENDOR_SRC)/firmware/hailo/hailo8_*.bin), \
         $(f):$(TARGET_COPY_OUT_VENDOR)/firmware/hailo/$(notdir $(f))) \
     $(foreach f,$(wildcard $(HAILO_VENDOR_SRC)/etc/hailo/models/*.hef), \
+        $(f):$(TARGET_COPY_OUT_VENDOR)/etc/hailo/models/$(notdir $(f))) \
+    $(foreach f,$(wildcard $(HAILO_VENDOR_SRC)/etc/hailo/models/*.labels), \
         $(f):$(TARGET_COPY_OUT_VENDOR)/etc/hailo/models/$(notdir $(f)))
 
 # libhailort.so is an ELF prebuilt, which must not go through PRODUCT_COPY_FILES; it is

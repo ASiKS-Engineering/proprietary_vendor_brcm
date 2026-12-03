@@ -1,7 +1,6 @@
-Place Hailo model artifacts here.
+Place Hailo model artifacts here (git-ignored, packaged by rpi5-vendor.mk when present):
+- default.hef: COCO model (rpi5/tools/fetch_hailo_model.ps1), fallback of hailo_detector
+- traffic_signs.hef + traffic_signs.labels: traffic sign model from hailo_traffic_sign_trainer,
+  the model_path of hailo_service.conf (device/brcm/rpi5/hailo); class names one per line
 
-Expected contents once integrated:
-- default.hef
-- additional HEF models selected by the Android Hailo service
-
-This placeholder is copied into the vendor image to keep the target path present until the real model artifacts are added.
+This placeholder is copied into the vendor image to keep the target path present.
